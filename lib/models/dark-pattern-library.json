@@ -1,0 +1,62 @@
+[
+    {
+        "id": "scarcity-countdown",
+        "name": "Countdown Scarcity",
+        "category": "scarcity",
+        "description": "Creates artificial urgency with countdown timers",
+        "examples": [
+            "Only 2 left in stock!",
+            "Sale ends in 15 minutes",
+            "Limited quantity available"
+        ],
+        "manipulationScore": 0.8
+    },
+    {
+        "id": "social-proof-fake",
+        "name": "Fake Social Proof",
+        "category": "social_proof",
+        "description": "Displays unverifiable claims about other users",
+        "examples": [
+            "10,000 people bought this today",
+            "Join thousands of satisfied customers",
+            "Trending now"
+        ],
+        "manipulationScore": 0.7
+    },
+    {
+        "id": "urgency-pressure",
+        "name": "Urgency Pressure",
+        "category": "urgency",
+        "description": "Forces quick decisions through time pressure",
+        "examples": [
+            "Act now or lose this deal",
+            "Offer expires soon",
+            "Last chance"
+        ],
+        "manipulationScore": 0.75
+    },
+    {
+        "id": "loss-aversion-framing",
+        "name": "Loss Framing",
+        "category": "loss_aversion",
+        "description": "Frames choices as losses rather than gains",
+        "examples": [
+            "Don't miss out on 50% savings",
+            "You're about to lose this discount",
+            "Save $100 or lose it forever"
+        ],
+        "manipulationScore": 0.85
+    },
+    {
+        "id": "false-authority",
+        "name": "False Authority",
+        "category": "authority",
+        "description": "Uses fake credentials or official-looking design",
+        "examples": [
+            "Official security notice",
+            "Verified by experts",
+            "Government approved"
+        ],
+        "manipulationScore": 0.9
+    }
+]

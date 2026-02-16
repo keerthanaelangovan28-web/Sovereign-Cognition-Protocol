@@ -1,0 +1,66 @@
+{
+  "manifest_version": 3,
+  "name": "Sovereign Cognition Protocol",
+  "version": "1.0.0",
+  "description": "Cognitive Immune System - Pre-emptive training against dark patterns using WebGPU simulations",
+  "icons": {
+    "16": "assets/icons/icon16.png",
+    "48": "assets/icons/icon48.png",
+    "128": "assets/icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "alarms"
+  ],
+  "optional_permissions": [
+    "notifications"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "lib/models/cognitive-model.js",
+        "content/behavioral-tracker.js",
+        "content/context-analyzer.js",
+        "content/cognitive-antigen-generator.js",
+        "content/digital-twin-arena.js",
+        "content/antibody-injector.js",
+        "content/content-script.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "assets/icons/icon16.png",
+      "48": "assets/icons/icon48.png",
+      "128": "assets/icons/icon128.png"
+    }
+  },
+  "options_page": "options/options.html",
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "lib/webgpu/compute-shaders.wgsl",
+        "lib/models/dark-pattern-library.json"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "minimum_chrome_version": "120"
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sovereign Cognition Protocol</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="popup-header">
+      <h1>🛡️ Sovereign Cognition</h1>
+      <span class="version">v1.0.0</span>
+    </header>
+    
+    <section class="immunity-status">
+      <div class="immunity-score">
+        <div class="score-circle">
+          <span id="immunity-score">--</span>
+        </div>
+        <p>Immunity Score</p>
+      </div>
+      
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-label">Simulations Today</span>
+          <span class="stat-value" id="sim-count">0</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Interventions</span>
+          <span class="stat-value" id="int-count">0</span>
+        </div>
+      </div>
+    </section>
+    
+    <section class="current-status">
+      <h3>Current Page Status</h3>
+      <div id="page-status" class="status-badge">
+        <span class="status-icon">✓</span>
+        <span class="status-text">No threats detected</span>
+      </div>
+    </section>
+    
+    <footer class="popup-footer">
+      <button id="open-dashboard">View Dashboard</button>
+      <button id="settings">Settings</button>
+    </footer>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
